@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Workbench",
+    "zh": "DSH 工作台"
+  },
+  "description": {
+    "en": "Plugin index of DSH Workbench",
+    "zh": "DSH 工作台插件索引"
+  },
+  "plugins": [
+    {
+      "name": "dsh-workbench",
+      "title": {
+        "en": "DSH Workbench",
+        "zh": "DSH 工作台"
+      },
+      "description": {
+        "en": "A multi-project workbench: an AI project manager per project, one global conversation to coordinate them, memory kept in files.",
+        "zh": "多项目工作台：每个项目一个 AI 项目经理，一个全局会话统筹全部，记忆写在文件里。"
+      },
+      "icon": "icon.svg",
+      "author": "JiuYou-hub",
+      "homepage": "https://github.com/JiuYou-hub/dsh-workbench-plugin#readme",
+      "repository": {
+        "url": "https://github.com/JiuYou-hub/dsh-workbench-plugin"
+      },
+      "versions": [
+        {
+          "version": "1.1.1",
+          "publishTimestamp": 1796728805,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/JiuYou-hub/dsh-workbench-plugin",
+            "commit": "92bbc3add4b62c3b80ab585312b10ceda4b66529"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
