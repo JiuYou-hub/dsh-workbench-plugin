@@ -12,7 +12,7 @@
 
 </div>
 
-> 本仓库只发布可以直接安装的插件，**免费使用，不公开源码**。使用条款见 [LICENSE.md](LICENSE.md)。
+> **免费使用**，个人和公司都可以。本仓库发布可以直接安装的插件。
 
 ## 能做什么
 
@@ -64,7 +64,7 @@ DeepSeek Harness 的"插件 → 实验插件"里打开 **自定义插件索引**
 https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json
 ```
 
-以后有新版本，"发现"页会显示"更新"，点一下即可。
+从"发现"页安装的，以后有新版本会显示"更新"，点一下即可。
 
 ## 数据和隐私
 
@@ -72,19 +72,13 @@ https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json
 - 插件只会访问 DeepSeek 官方接口查询余额；同步到仓库时只推送到你自己配置的 git 仓库。
 - git 访问令牌存在本机 dsh 目录，不进工作台、不进仓库；诊断包里的密钥会自动遮掉。
 
-## 使用条款
+## 许可
 
-[PolyForm Internal Use License 1.0.0](LICENSE.md)，简单说：
-
-- ✅ 个人和公司都可以免费使用，用于自己的工作和业务。
-- ✅ 可以为自己的使用而修改。
-- ❌ 不可以转发、再发布、出售本插件或基于它改出来的版本。
-
-以上只是摘要，以英文原文为准。字体 Chakra Petch、Share Tech Mono 按 SIL Open Font License 1.1 随附，许可证在 `assets/fonts/`。
+免费使用，个人和公司都可以；请勿转发或再发布，详见 [LICENSE.md](LICENSE.md)。随附字体 Chakra Petch、Share Tech Mono 的许可证在 `assets/fonts/`。
 
 ## 反馈
 
-遇到问题请在 [Issues](../../issues) 里提。附上"设置 → 诊断 → 导出诊断包"生成的文件会更快定位。
+问题和建议欢迎在 [Issues](../../issues) 里提，附上"设置 → 诊断 → 导出诊断包"生成的文件会更快定位。暂不接受代码贡献。
 
 ---
 
@@ -94,7 +88,7 @@ https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json
 
 **DSH Workbench turns DeepSeek Harness into a workbench for running several projects at once.** Each project gets its own AI project manager; one global conversation coordinates them all. Memory lives in files, so work carries on across conversations and computers.
 
-> This repository publishes the installable plugin only. **Free to use; the source code is not published.** See [LICENSE.md](LICENSE.md).
+> **Free to use** for individuals and companies. This repository publishes the installable plugin.
 
 **Features**
 - **A project manager per project**: each project has its own conversation that reads the project's handoff and to-dos at the start. Large projects can be split into roles addressed with `@role`.
@@ -103,10 +97,10 @@ https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json
 - **A daily glance**: summary, decisions waiting for you, recent activity, system notifications, cost per project priced from tokens and the DeepSeek price table, weekly health checks and daily backups.
 - **Two visual styles**, git sync with secret and large-file checks, moving the whole workbench to another drive, a redacted diagnostics bundle, and guided tours.
 
-**Install** (Windows, DeepSeek Harness desktop >=0.2.2-rc.3 <0.3.0): download `dsh-workbench-installer-<version>.zip` from [Releases](../../releases/latest), unzip it, and double-click `一键安装.cmd` in the `DSH工作台一键安装` folder. Running it again only updates the plugin. To update from inside the app, turn on **Custom plugin indexes** under Plugins → Experimental plugins and add `https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json` in the Discover tab.
+**Install** (Windows, DeepSeek Harness desktop >=0.2.2-rc.3 <0.3.0): download `dsh-workbench-installer-<version>.zip` from [Releases](../../releases/latest), unzip it, and double-click `一键安装.cmd` in the `DSH工作台一键安装` folder. Running it again only updates the plugin. To install and update from inside the app, turn on **Custom plugin indexes** under Plugins → Experimental plugins and add `https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json` in the Discover tab.
 
 **Privacy**: everything stays in the workbench folder on your computer. The plugin only calls the official DeepSeek API to read the balance, and pushes only to git repositories you configure.
 
-**License**: [PolyForm Internal Use License 1.0.0](LICENSE.md): free for individuals and companies for their own internal use, modifications allowed for that use, no distribution or resale. The bundled fonts Chakra Petch and Share Tech Mono are under the SIL Open Font License 1.1 (see `assets/fonts/`).
+**License**: free to use for individuals and companies; please do not redistribute or republish it. See [LICENSE.md](LICENSE.md). The bundled fonts' licenses are in `assets/fonts/`.
 
-**Feedback**: open an [issue](../../issues); attaching the diagnostics bundle (Settings → 诊断 → 导出诊断包) helps.
+**Feedback**: questions and suggestions are welcome as [issues](../../issues); attaching the diagnostics bundle (Settings → 诊断 → 导出诊断包) helps. Code contributions are not accepted for now.
