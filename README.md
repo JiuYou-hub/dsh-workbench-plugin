@@ -48,21 +48,34 @@
 
 ## 安装
 
-需要：Windows，已安装 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 桌面版 >=0.2.2-rc.3 <0.3.0，有 DeepSeek API Key。
+需要：Windows，[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 桌面版 >=0.2.2-rc.3 <0.3.0，DeepSeek API Key，能连上 GitHub。
+
+### 方式一：一键安装（推荐）
 
 1. 到 [Releases](../../releases/latest) 下载 `dsh-workbench-installer-<版本>.zip`。
-2. 解压，进入 `DSH工作台一键安装` 文件夹，双击 **一键安装.cmd**。
+2. 解压，进入 `DSH工作台一键安装` 文件夹，双击 **一键安装.cmd**。没装桌面版的会自动下载安装。
 3. 打开桌面版，默认就进"工作台"首页，跟着页面上的引导走。
 
-安装时插件从本仓库下载（需要能连上 GitHub）；连不上时先用安装包里的文件装，以后能连上了再双击一次即可。
+一键安装会顺便打开下面方式二里的插件索引，以后可以在应用里更新。连不上 GitHub 时先用安装包里的文件装，能连上以后再双击一次即可。
+
+### 方式二：在应用里从插件索引安装
+
+已经装好桌面版的，不用下载安装包：
+
+1. 桌面版左侧点"插件"，在"实验性插件"（或"更多"）里打开 **自定义插件索引**。
+2. 插件页多出"发现"标签，点进去，点 **添加索引源**，填入：
+
+   ```
+   https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json
+   ```
+
+3. 在列表里找到"DSH 工作台"，点 **安装**。
 
 ### 以后更新
 
-一键安装会顺便打开 DeepSeek Harness 的 **自定义插件索引**（实验功能）并填好本仓库的索引。以后有新版本，在桌面版"插件 → 发现"里点 **更新** 就行，不用再下载安装包。
+有新版本时，桌面版"插件 → 发现"里会显示 **更新**，点一下就行，工作台里的项目和记录不动。
 
-再双击一次新版本的一键安装也可以，工作台里的项目和记录不动。1.1.1 及以前的安装包装的副本不能在应用里更新，用 1.1.2 或更新的安装包再装一次就换过来了。
-
-不用一键安装、想手动设置的：在"插件 → 实验插件"里打开 **自定义插件索引**，在"发现"页添加 `https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json`，从那里安装。
+1.1.1 及以前的安装包装的不能在应用里更新，用 1.1.2 或更新的安装包再装一次就能更新了。
 
 ## 数据和隐私
 
@@ -95,7 +108,18 @@
 - **A daily glance**: summary, decisions waiting for you, recent activity, system notifications, cost per project priced from tokens and the DeepSeek price table, weekly health checks and daily backups.
 - **Two visual styles**, git sync with secret and large-file checks, moving the whole workbench to another drive, a redacted diagnostics bundle, and guided tours.
 
-**Install** (Windows, DeepSeek Harness desktop >=0.2.2-rc.3 <0.3.0): download `dsh-workbench-installer-<version>.zip` from [Releases](../../releases/latest), unzip it, and double-click `一键安装.cmd` in the `DSH工作台一键安装` folder. The installer downloads the plugin from this repository (falling back to the bundled files when GitHub is unreachable) and turns on **Custom plugin indexes** with this repository's index, so later versions show an **Update** button under Plugins → Discover. Copies installed by 1.1.1 or earlier installers cannot update in the app; run a 1.1.2 or later installer once to switch. To set it up by hand, turn on **Custom plugin indexes** under Plugins → Experimental plugins and add `https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json` in the Discover tab.
+**Install** (Windows, DeepSeek Harness desktop >=0.2.2-rc.3 <0.3.0, access to GitHub):
+
+- **One-click installer (recommended)**: download `dsh-workbench-installer-<version>.zip` from [Releases](../../releases/latest), unzip it, and double-click `一键安装.cmd` in the `DSH工作台一键安装` folder. It also turns on the plugin index below, so the plugin can be updated in the app.
+- **From the plugin index in the app**: open Plugins, turn on **Custom plugin indexes** under Experimental plugins (or More), open the new Discover tab, choose **Add index source** and enter
+
+  ```
+  https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json
+  ```
+
+  then install "DSH Workbench".
+
+**Updates**: new versions show an **Update** button under Plugins → Discover. Copies installed by 1.1.1 or earlier installers cannot update in the app; run a 1.1.2 or later installer once to switch.
 
 **Privacy**: everything stays in the workbench folder on your computer. The plugin only calls the official DeepSeek API to read the balance, and pushes only to git repositories you configure.
 
