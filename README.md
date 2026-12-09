@@ -69,7 +69,9 @@
    https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json
    ```
 
-3. 在列表里找到"DSH 工作台"，点 **安装**。
+3. 在列表里找到"DSH 工作台"，点 **安装**，装好后点 **立即启用**。左侧马上出现"工作台"，不用重启。
+
+这种方式不会问工作台放在哪里（默认是 `文档\DSH工作台`，以后可以在工作台"设置"里迁移），也不会顺带安装 Git（导入 git 项目和同步要用）。
 
 ### 以后更新
 
@@ -117,7 +119,7 @@
   https://jiuyou-hub.github.io/dsh-workbench-plugin/index.json
   ```
 
-  then install "DSH Workbench".
+  then click **Install** on "DSH Workbench" and **Enable now** when it finishes. The workbench appears in the sidebar right away, without a restart. This method keeps the default folder `Documents\DSH工作台` (you can move it later in the workbench settings) and does not install Git, which importing git projects and syncing need.
 
 **Updates**: new versions show an **Update** button under Plugins → Discover. Copies installed by 1.1.1 or earlier installers cannot update in the app; run a 1.1.2 or later installer once to switch.
 
