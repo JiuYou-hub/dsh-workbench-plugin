@@ -49,6 +49,18 @@
           "engines": {
             "dsh": ">=0.2.2-rc.3 <0.3.0"
           }
+        },
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1797500723,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/JiuYou-hub/dsh-workbench-plugin",
+            "commit": "f1abd1636ad5918ef98ba18d8f3047c68ffe032f"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0"
+          }
         }
       ]
     }
