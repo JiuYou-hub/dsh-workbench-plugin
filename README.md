@@ -6,7 +6,7 @@
 
 每个项目有自己的 AI 项目经理，一个全局会话统筹全部；记忆写在文件里，换会话、换电脑都能接着干。
 
-`版本 1.2.0` · `DeepSeek Harness >=0.2.2-rc.3 <0.3.0` · `Windows 桌面版` · [English](#english)
+`版本 1.2.1` · `DeepSeek Harness >=0.2.2-rc.3 <0.3.0` · `Windows 桌面版` · [English](#english)
 
 ![首页](docs/images/home.jpg)
 
